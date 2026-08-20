@@ -1,0 +1,48 @@
+<mxfile host="65bd71144e">
+    <diagram id="WVRTVr3gSZsbTT7Xfgfs" name="Page-1">
+        <mxGraphModel dx="572" dy="495" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-2" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;shadow=0;fillColor=#3B8DF1;verticalAlign=top;labelPosition=center;verticalLabelPosition=bottom;shape=mxgraph.gcp2.website" value="" vertex="1">
+                    <mxGeometry height="37" width="38.14" x="440" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-15" edge="1" parent="1" source="BZ71QNW4E9tx6IKa2Hbl-3" style="edgeStyle=none;html=1;dashed=1;" target="BZ71QNW4E9tx6IKa2Hbl-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-3" parent="1" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.bots;fillColor=none;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="57" width="60" x="270" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="lfma core" vertex="1">
+                    <mxGeometry height="30" width="70" x="260" y="187" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-24" edge="1" parent="1" source="BZ71QNW4E9tx6IKa2Hbl-5" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;strokeColor=#33FF33;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="250" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Groq API" vertex="1">
+                    <mxGeometry height="30" width="60" x="429.07" y="113.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-8" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.script;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="124.07" y="83.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Scripts" vertex="1">
+                    <mxGeometry height="30" width="60" x="109.07" y="113.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-14" edge="1" parent="1" source="BZ71QNW4E9tx6IKa2Hbl-12" style="html=1;" target="BZ71QNW4E9tx6IKa2Hbl-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-12" parent="1" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/identity/Users.svg;" value="" vertex="1">
+                    <mxGeometry height="41.72" width="38.14" x="190" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="users" vertex="1">
+                    <mxGeometry height="30" width="60" x="179.07" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="BZ71QNW4E9tx6IKa2Hbl-21" edge="1" parent="1" source="BZ71QNW4E9tx6IKa2Hbl-8" style="edgeStyle=none;html=1;entryX=-0.017;entryY=0.505;entryDx=0;entryDy=0;entryPerimeter=0;" target="BZ71QNW4E9tx6IKa2Hbl-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
