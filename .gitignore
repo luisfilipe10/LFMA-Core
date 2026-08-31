@@ -1,0 +1,13 @@
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Variáveis de ambiente e segredos
+.env
+.streamlit/secrets.toml
+
+# Ambiente virtual e cache do Python
+__pycache__/
+*.pyc
+.venv/
+venv/
