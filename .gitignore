@@ -1,6 +1,7 @@
 # Configurações de IDE
 .vscode/
 .idea/
+.vscode
 
 # Variáveis de ambiente e segredos
 .env
