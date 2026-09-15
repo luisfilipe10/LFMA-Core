@@ -173,8 +173,7 @@ Desenvolvido por **Martins**.
 
 ## Licença
 
-Nenhum arquivo de licença foi identificado no material fornecido. Defina uma licença antes de distribuir o projeto publicamente.
-
+LICENSE MIT
 ## Referências
 
 [1]: https://console.groq.com/keys "Groq Console — API Keys"
