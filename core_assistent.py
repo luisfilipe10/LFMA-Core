@@ -370,7 +370,7 @@ with st.sidebar:
 
     # Adiciona linhas divisórias e explicações extras na barra lateral
     st.markdown("---")
-    st.markdown("Desenvolvido para auxiliar suas tarefas de programação e engenharia.")
+    st.markdown("Desenvolvido para auxiliar suas tarefas de Programação.")
 
     st.markdown("---")
     
