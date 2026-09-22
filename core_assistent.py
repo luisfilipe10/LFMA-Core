@@ -448,7 +448,7 @@ if prompt := st.chat_input("Qual sua dúvida sobre Programacao ?"):
                     messages = messages_for_api,
                     model = "openai/gpt-oss-20b", 
                     temperature = 0.4,
-                    max_tokens = 200,
+                    max_tokens = 2900,
                 )
                
                 
