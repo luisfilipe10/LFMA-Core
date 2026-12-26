@@ -1,0 +1,20 @@
+# IDEs
+.vscode/
+.idea/
+
+# Secrets e variáveis locais
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testes e ferramentas
+.pytest_cache/
+.coverage
+htmlcov/
